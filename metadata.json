@@ -1,0 +1,6 @@
+{
+  "name": "권희준 | AI Business Builder",
+  "description": "아이디어를 사업으로 만드는 1인 비즈니스 스튜디오. AI로 생각하고, 직접 만들고, 시장으로 연결합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
